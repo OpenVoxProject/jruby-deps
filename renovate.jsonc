@@ -5,7 +5,9 @@
   "assigneesFromCodeOwners": true,
   "automerge": true,
   "automergeType": "pr",
-  "dependencyDashboard": true,
+  "dependencyDashboard": {
+    "enabled": true
+  },
   "enabledManagers": ["leiningen"],
 
   "packageRules": [
