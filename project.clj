@@ -1,4 +1,4 @@
-(def jruby-version "10.1.3.0")
+(def jruby-version "10.1.3.1")
 
 (defproject org.openvoxproject/jruby-deps "10.1.3.0-2-SNAPSHOT"
   :description "JRuby dependencies"
